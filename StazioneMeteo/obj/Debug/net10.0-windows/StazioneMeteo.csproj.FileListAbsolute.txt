@@ -1,0 +1,16 @@
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\bin\Debug\net10.0-windows\StazioneMeteo.exe
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\bin\Debug\net10.0-windows\StazioneMeteo.deps.json
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\bin\Debug\net10.0-windows\StazioneMeteo.runtimeconfig.json
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\bin\Debug\net10.0-windows\StazioneMeteo.dll
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\bin\Debug\net10.0-windows\StazioneMeteo.pdb
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\obj\Debug\net10.0-windows\StazioneMeteo.Form1.resources
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\obj\Debug\net10.0-windows\StazioneMeteo.csproj.GenerateResource.cache
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\obj\Debug\net10.0-windows\StazioneMeteo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\obj\Debug\net10.0-windows\StazioneMeteo.AssemblyInfoInputs.cache
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\obj\Debug\net10.0-windows\StazioneMeteo.AssemblyInfo.cs
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\obj\Debug\net10.0-windows\StazioneMeteo.csproj.CoreCompileInputs.cache
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\obj\Debug\net10.0-windows\StazioneMeteo.dll
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\obj\Debug\net10.0-windows\refint\StazioneMeteo.dll
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\obj\Debug\net10.0-windows\StazioneMeteo.pdb
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\obj\Debug\net10.0-windows\StazioneMeteo.genruntimeconfig.cache
+C:\Users\lorenzo\Desktop\c sharp\StazioneMeteo\StazioneMeteo\obj\Debug\net10.0-windows\ref\StazioneMeteo.dll
